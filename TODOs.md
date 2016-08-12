@@ -2,6 +2,10 @@ List of TODO in the Music Graph Explorer project, in no order of priority:
 
 1. In `DataAccess`, cleanup connection properties to read from a config file
 
-2. Add `Artist` relevance within a `Genre` in the `DataAccess.GetArtistForSpotifyId` method. This can only be done once we compute Artist relevance within a genre.
+2. Compute Artist relevance within a Genre.
 
-3. 
+3. Add `Artist` relevance within a `Genre` in the `DataAccess.GetArtistForSpotifyId` method. This can only be done once we compute Artist relevance within a genre.
+
+4. Add `Artist` relevance within a `Genre` in the `DataAccess.GetAllArtistsForGenres` method. This can only be done once we compute Artist relevance within a genre.
+
+5. Figure out a way to speed up computation of relevance scores between artists and between artist and genre. Think of parallelizing the process.
