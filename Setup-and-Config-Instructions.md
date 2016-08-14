@@ -6,4 +6,10 @@ This section summarizes how to set up a PC to run the Music Graph Explorer solut
 - Install Neo4j on your local box. Install folder: `C:\Program Files\Neo4j CE 3.0.4`
 
 ## 2. Download test music graph store to your local box and test Neo4j installation
-- Download the full defaul.graphdb folder ([OneDrive location] (https://1drv.ms/f/s!AugVHxjh0dP-gv9hnfgYHRD6WmudJA))
+- Download the full defaul.graphdb folder ([OneDrive location] (https://1drv.ms/f/s!AugVHxjh0dP-gv9hnfgYHRD6WmudJA)). Size: approx. 200 Mb
+- 
+
+## 3. Set up visual studio
+- Download and install VS 2012, 2013, or 2015. Ensure you have at least VS 2012 Update 3 installed, and [Visual Studio Tools for Git] (https://visualstudiogallery.msdn.microsoft.com/abafc7d6-dcaa-40f4-8a5e-d6724bdb980c) so you can pull the solution from Git directly from VS. On VS 2012, ensure you have selected the Git Provider under _Tools>Options>Source Control_
+- 
+
