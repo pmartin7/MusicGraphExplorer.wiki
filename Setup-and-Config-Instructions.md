@@ -13,18 +13,18 @@ This section summarizes how to set up a PC to run the Music Graph Explorer solut
 - enter user name _neo4j_ and password _Gr@phexplore1_ 
 - Type in a Cypher query to retrieve 15 nodes from _Nirvana's_ subgraph of related artists and genres:
 
-    MATCH (b:Artist)<-[:RELATED]-(a:Artist {Name: "Nirvana"})-[:IN_GENRE]->(g)
+    `MATCH (b:Artist)<-[:RELATED]-(a:Artist {Name: "Nirvana"})-[:IN_GENRE]->(g)
     RETURN a, b, g
-    LIMIT 15
+    LIMIT 15`
 
 - type in another query to retrieve count of artists and genres:
 
-    MATCH (a:Artist) 
+    `MATCH (a:Artist) 
     WITH count(distinct a) as totalArtists
     MATCH (g:Genre)
     WITH totalArtists, count(distinct g) as totalGenres
     MATCH (a)-[r:RELATED]->(b)
-    RETURN totalArtists, totalGenres, count(distinct r) as totalArtistRelationships
+    RETURN totalArtists, totalGenres, count(distinct r) as totalArtistRelationships`
 
 ## 3. Set up visual studio
 - Download and install VS 2012, 2013, or 2015. Ensure you have at least VS 2012 Update 3 installed, and [Visual Studio Tools for Git] (https://visualstudiogallery.msdn.microsoft.com/abafc7d6-dcaa-40f4-8a5e-d6724bdb980c) so you can pull the solution from Git directly from VS. On VS 2012, ensure you have selected the Git Provider under _Tools>Options>Source Control_
