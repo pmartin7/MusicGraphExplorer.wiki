@@ -31,5 +31,6 @@ This section summarizes how to set up a PC to run the Music Graph Explorer solut
 - Under VS _Team Explorer>Connect_, Clone the Music Graph Explorer to a local git repository. Clone it from this url: `https://github.com/pmartin7/MusicGraphExplorer.git`. Then sync from the _unsynced commits_ tab. This will prompt for your GitHub credentials.
 - Open the MusicGraphExplorer.sln solution from your local repository.
 - The solution is currently built using .Net framework 4.5.2. This may prompt you to download the latest version of the .Net framework.
+- Open the solution in VS. Using the Nuget Pakcage Manager, download the Neo4j.Driver package for the MusicGraphStore project. This will install the library used to query Neo4j.
 
 
