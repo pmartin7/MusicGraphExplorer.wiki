@@ -32,5 +32,8 @@ This section summarizes how to set up a PC to run the Music Graph Explorer solut
 - Open the MusicGraphExplorer.sln solution from your local repository.
 - The solution is currently built using .Net framework 4.5.2. This may prompt you to download the latest version of the .Net framework.
 - Open the solution in VS. Using the Nuget Pakcage Manager, download the Neo4j.Driver package for the MusicGraphStore project. This will install the library used to query Neo4j.
+- Rebuild the solution. The build should succeed.
+- In test manager, run all tests, after ensuring that Neo4j is started using the right folder for the Music Graph Store. all tests should pass successfully.
+- Start the SampleApp console application. Have fun :)
 
 
