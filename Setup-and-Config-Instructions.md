@@ -27,7 +27,7 @@ This section summarizes how to set up a PC to run the Music Graph Explorer solut
     RETURN totalArtists, totalGenres, count(distinct r) as totalArtistRelationships`
 
 ## 3. Set up visual studio
-- Download and install VS 2012, 2013, or 2015. Ensure you have at least [VS 2012 Update 5](http://go.microsoft.com/fwlink/?LinkID=614857) installed, and [Visual Studio Tools for Git] (https://visualstudiogallery.msdn.microsoft.com/abafc7d6-dcaa-40f4-8a5e-d6724bdb980c) so you can pull the solution from Git directly from VS. On VS 2012, ensure you have selected the Git Provider under _Tools>Options>Source Control_
+- Download and install VS 2012, 2013, or 2015. Ensure you have at least [VS 2012 Update 5](http://go.microsoft.com/fwlink/?LinkID=614857) installed, [Visual Studio Tools for Git] (https://visualstudiogallery.msdn.microsoft.com/abafc7d6-dcaa-40f4-8a5e-d6724bdb980c) so you can pull the solution from Git directly from VS, and [Nuget Package Manager for VS 2012](https://visualstudiogallery.msdn.microsoft.com/27077b70-9dad-4c64-adcf-c7cf6bc9970c) (if you use VS2012) to download the dependencies for the solution.. On VS 2012, ensure you have selected the Git Provider under _Tools>Options>Source Control_
 - Under VS _Team Explorer>Connect_, Clone the Music Graph Explorer to a local git repository. Clone it from this url: `https://github.com/pmartin7/MusicGraphExplorer.git`. Then sync from the _unsynced commits_ tab. This will prompt for your GitHub credentials.
 - Open the MusicGraphExplorer.sln solution from your local repository.
 - The solution is currently built using .Net framework 4.5.2. This may prompt you to download the latest version of the .Net framework.
