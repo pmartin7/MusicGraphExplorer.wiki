@@ -1,7 +1,5 @@
 List of TODO in the Music Graph Explorer project, in no order of priority:
 
-1. In `DataAccess`, cleanup connection properties to read from a config file
-
 2. Compute Artist relevance within a Genre.
 
 3. Create a helper method which creates an `Artist` or `Genre` object from an Neo4j `IRecord` or `INode`
