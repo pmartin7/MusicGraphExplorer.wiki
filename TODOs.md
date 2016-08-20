@@ -2,8 +2,6 @@ List of TODO in the Music Graph Explorer project, in no order of priority:
 
 2. Compute Artist relevance within a Genre.
 
-3. Create a helper method which creates an `Artist` or `Genre` object from an Neo4j `IRecord` or `INode`
-
 3. Add `Artist` relevance within a `Genre` in the `DataAccess.GetArtistForSpotifyId` method. This can only be done once we compute Artist relevance within a genre.
 
 4. Add `Artist` relevance within a `Genre` in the `DataAccess.GetAllArtistsForGenres` method. This can only be done once we compute Artist relevance within a genre.
