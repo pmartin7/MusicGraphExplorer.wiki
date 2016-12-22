@@ -1,5 +1,7 @@
 List of TODO in the Music Graph Explorer project, in no order of priority:
 
+1. Create a base `GetArtistResponseBase` and `GetGenreResponseBase` class that other response data contract classes can inherit from
+
 2. Compute Artist relevance within a Genre.
 
 3. Add `Artist` relevance within a `Genre` in the `DataAccess.GetArtistForSpotifyId` method. This can only be done once we compute Artist relevance within a genre.
