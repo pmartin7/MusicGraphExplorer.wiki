@@ -12,6 +12,8 @@ List of TODO in the Music Graph Explorer project, in no order of priority:
 
 6. Find a way to implement full text search to search artists and genres by name
 
+6. Create test for web service APIs
+
 7. add settings to tests
 
 8. read the list of seed artists from a settings file
