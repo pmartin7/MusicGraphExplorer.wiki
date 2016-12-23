@@ -13,7 +13,6 @@ The goal was to be able to have clients call an endpoint like "http://.../api/..
     <%@ Import Namespace="System.Web.Routing" %>
     <%@ Import Namespace="System.ServiceModel.Activation" %>
     <%@ Import Namespace="System.ServiceModel.Web " %>
-    
     <script RunAt="server">
         void Application_Start(object sender, EventArgs e)
         {
