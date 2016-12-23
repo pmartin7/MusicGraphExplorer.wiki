@@ -7,7 +7,7 @@ The goal was to be able to have clients call an endpoint like "http://.../api/..
 
 * First, add a Global.asax file (empty) in the root of the web service solution.
 * In the file, add the following to specify the routing:
-
+`
     <%@ Application Language="C#" %>
     <%@ Import Namespace="System.Web.Routing" %>
     <%@ Import Namespace="System.ServiceModel.Activation" %>
@@ -24,9 +24,11 @@ The goal was to be able to have clients call an endpoint like "http://.../api/..
             routes.Add(new ServiceRoute("api", new WebServiceHostFactory(), typeof(MusicGraphExplorerAPI.MusicGraphAPI))); 
         }
     </script>
+`
 
 * We also need to import the routing module into the Web.config file:
 
+`
     <system.webServer>
         <modules runAllManagedModulesForAllRequests="true">
           <add name="UrlRoutingModule" type="System.Web.Routing.UrlRoutingModule, System.Web, Version=4.0.0.0,     Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
@@ -36,16 +38,21 @@ The goal was to be able to have clients call an endpoint like "http://.../api/..
         </handlers>
         <directoryBrowse enabled="false"/>
      </system.webServer>
+`
 
 * We also need to enable asp.net in the Web.config file:
 
+`
         <serviceHostingEnvironment multipleSiteBindingsEnabled="true" aspNetCompatibilityEnabled="true" />
+`
 
 * Finally, we need to decorate the service class (not the interface)
 
+`
     [AspNetCompatibilityRequirements(RequirementsMode = AspNetCompatibilityRequirementsMode.Allowed)]
     public class MusicGraphAPI : IMusicGraphAPI
     {
        ....
+`
 
 That works like a charm
