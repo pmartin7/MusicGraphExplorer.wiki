@@ -10,9 +10,11 @@ The goal was to be able to have clients call an endpoint like "http://.../api/..
 `    <%@ Application Language="C#" %>
     <%@ Import Namespace="System.Web.Routing" %>
     <%@ Import Namespace="System.ServiceModel.Activation" %>
-    <%@ Import Namespace="System.ServiceModel.Web " %>`
+    <%@ Import Namespace="System.ServiceModel.Web " %>
+`
 
-`    <script RunAt="server">
+`    
+        <script RunAt="server">
         void Application_Start(object sender, EventArgs e)
         {
             RegisterRoutes(RouteTable.Routes);
@@ -22,7 +24,8 @@ The goal was to be able to have clients call an endpoint like "http://.../api/..
         {
             routes.Add(new ServiceRoute("api", new WebServiceHostFactory(), typeof(MusicGraphExplorerAPI.MusicGraphAPI))); 
         }
-    </script>`
+    </script>
+`
 
 * We also need to import the routing module into the Web.config file:
 
