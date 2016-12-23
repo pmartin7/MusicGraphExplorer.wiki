@@ -7,6 +7,7 @@ The goal was to be able to have clients call an endpoint like "http://.../api/..
 
 * First, add a Global.asax file (empty) in the root of the web service solution.
 * In the file, add the following to specify the routing:
+
 `
     <%@ Application Language="C#" %>
     <%@ Import Namespace="System.Web.Routing" %>
