@@ -1,8 +1,10 @@
 List of TODO in the Music Graph Explorer project, in no order of priority:
 
-1. Make sure that an empty result is returned if we do not find any path between artists
-
 1. Create a base `GetArtistResponseBase` and `GetGenreResponseBase` class that other response data contract classes can inherit from
+
+2. exception processing
+
+3. build an http client to the web service
 
 2. Compute Artist relevance within a Genre.
 
