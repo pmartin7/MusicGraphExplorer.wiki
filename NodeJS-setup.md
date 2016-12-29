@@ -10,4 +10,8 @@
 * log in the azure account. Type ``azure login``
 * Commands available here: https://docs.microsoft.com/en-us/azure/virtual-machines/azure-cli-arm-commands
 
+## Visual Studio - install node.js tools for visual studio
+* Install v 1.2 from here: https://marketplace.visualstudio.com/items?itemName=NodejsToolsforVisualStudio.NodejsTools12forVisualStudio2015
+
+
 
