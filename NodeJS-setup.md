@@ -8,5 +8,6 @@
 * install using MSI on Windows: http://aka.ms/webpi-azure-cli
 * verify that it works: open a command prompt and type in ``azure --version``
 * log in the azure account. Type ``azure login``
+* Commands available here: https://docs.microsoft.com/en-us/azure/virtual-machines/azure-cli-arm-commands
 
 
