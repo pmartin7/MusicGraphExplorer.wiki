@@ -12,6 +12,8 @@
 
 ## Visual Studio - install node.js tools for visual studio
 * Install v 1.2 from here: https://marketplace.visualstudio.com/items?itemName=NodejsToolsforVisualStudio.NodejsTools12forVisualStudio2015
+* product documentation and tutorial available here: https://github.com/Microsoft/nodejstools
+
 
 
 
