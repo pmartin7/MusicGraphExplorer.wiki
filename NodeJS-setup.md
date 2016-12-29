@@ -14,6 +14,11 @@
 * Install v 1.2 from here: https://marketplace.visualstudio.com/items?itemName=NodejsToolsforVisualStudio.NodejsTools12forVisualStudio2015
 * product documentation and tutorial available here: https://github.com/Microsoft/nodejstools
 
+## Use node-fetch for http requests
+* install in the node project with npm (node package manager)
+* https://www.npmjs.com/package/node-fetch
+
+
 
 
 
