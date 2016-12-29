@@ -1,6 +1,12 @@
 ## Install Node.js and npm
 * from here: https://nodejs.org/en/#download
 * installed v 7.3.0
+* ensure that the install works: open command prompt and type in ``npm --version``
 
 ## Install Azure command line interface
 * this will allow to manage Azure resources remotely
+* install using MSI on Windows: http://aka.ms/webpi-azure-cli
+* verify that it works: open a command prompt and type in ``azure --version``
+* log in the azure account. Type ``azure login``
+
+
