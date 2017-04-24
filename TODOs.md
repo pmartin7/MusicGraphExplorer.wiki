@@ -4,6 +4,8 @@ List of TODO in the Music Graph Explorer project, in no order of priority:
 
 1. Speed up search API with a proper index 
 
+2. Bug: why is artist relevance within artist > 1? For instance, search for Artist = Soundgarden
+
 2. exception processing and return Http Errors in the API webservice
 
 2. ArtistDetail page in website UI - asynchronously load artist, related artists, and images of the related artists
