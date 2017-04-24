@@ -4,6 +4,8 @@ List of TODO in the Music Graph Explorer project, in no order of priority:
 
 2. exception processing and return Http Errors in the API webservice
 
+2. ArtistDetail page in website UI - asynchronously load artist, related artists, and images of the related artists
+
 3. Allow testing the website UI against a local API or the prod API, based on configuration setting
 
 3. Develop worker service for all computes, and host them on Azure
