@@ -2,6 +2,8 @@ List of TODO in the Music Graph Explorer project, in no order of priority:
 
 1. Create a base `GetArtistResponseBase` and `GetGenreResponseBase` class that other response data contract classes can inherit from
 
+1. Speed up search API with a proper index 
+
 2. exception processing and return Http Errors in the API webservice
 
 2. ArtistDetail page in website UI - asynchronously load artist, related artists, and images of the related artists
