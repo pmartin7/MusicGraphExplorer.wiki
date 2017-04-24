@@ -2,7 +2,9 @@ List of TODO in the Music Graph Explorer project, in no order of priority:
 
 1. Create a base `GetArtistResponseBase` and `GetGenreResponseBase` class that other response data contract classes can inherit from
 
-2. exception processing
+2. exception processing and return Http Errors in the API webservice
+
+3. Develop worker service for all computes, and host them on Azure
 
 3. build an http client to the web service
 
