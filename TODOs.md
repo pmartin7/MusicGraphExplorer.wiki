@@ -1,5 +1,7 @@
 List of TODO in the Music Graph Explorer project, in no order of priority:
 
+1. Create a client library for the web service, and handle calling the local endpoint in debug mode from within the library
+
 1. Create a base `GetArtistResponseBase` and `GetGenreResponseBase` class that other response data contract classes can inherit from
 
 1. Speed up search API with a proper index 
